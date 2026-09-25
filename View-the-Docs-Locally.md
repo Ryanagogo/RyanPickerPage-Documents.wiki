@@ -1,43 +1,18 @@
 # View the Docs Locally
 
-Simple steps to run this Docusaurus site on your own machine.
+From the project folder:
 
-## Prerequisites
+```bash
+npm start
+```
 
-- [Node.js](https://nodejs.org/) version 20 or later installed
-- [Git](https://git-scm.com/) installed
+Then open [http://localhost:3000](http://localhost:3000). The dev server
+hot-reloads, so any doc edits show up immediately.
 
-## Steps
-
-1. **Clone the repo**
-
-   ```bash
-   git clone https://github.com/Ryanagogo/RyanPickerPage-Documents.git
-   cd RyanPickerPage-Documents
-   ```
-
-2. **Install dependencies**
-
-   ```bash
-   npm install
-   ```
-
-3. **Start the dev server**
-
-   ```bash
-   npm start
-   ```
-
-4. **Open the site**
-
-   Your browser should open automatically. If not, go to:
-   [http://localhost:3000](http://localhost:3000)
-
-   The dev server hot-reloads, so any doc edits show up immediately.
+In Claude Code, `/view-local-docs` does this for you — it starts the server (or
+detects one already running) and gives you the link.
 
 ## Optional: preview the production build
-
-If you want to see exactly what will be deployed (instead of the dev server):
 
 ```bash
 npm run build
@@ -46,7 +21,7 @@ npm run serve
 
 ## Troubleshooting
 
-If the dev server is behaving oddly (e.g. showing stale content), clear the cache and restart:
+If the dev server is showing stale content:
 
 ```bash
 npm run clear
